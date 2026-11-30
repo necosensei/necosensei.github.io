@@ -25,7 +25,7 @@ $
 AIがRSAか何かを解いたという噂が広まって界隈がざわざわしてるらしい…
 \[
   % RSA
-  \left(m^e\right)^d = m \pmod{N}, \where d = e^{-1} \pmod{\phi{N}}.
+  \left(m^e\right)^d = m \pmod{N}, \quad\where d = e^{-1} \pmod{\phi(N)}.
 \]
 <hr>2026/11/21 (土)
 とうとうAIが一般化リーマン予想を解いたと主張してるとのこと.
