@@ -22,9 +22,15 @@ $
 $
 <!-- pre -->
 <hr>2026/12/01 (月)
-どうやら <a href="https://cirg.org/statements/1/">Anthropic が Ring-LWEやModule-LWE のいくつかのバージョンを含む、
+どうやら Anthropic が Ring-LWEやModule-LWE のいくつかのバージョンを含む、
 特定のモジュール格子問題を解くための量子準多項式時間アルゴリズムを見つけた
-という事らしい…</a>
+という事らしい…<br>
+<a href="https://cirg.org/statements/1/">https://cirg.org/statements/1/</a><br>
+<br>
+ETH の否定的解決以降楕円離散対数問題なども散々やられているらしい…<br>
+<a href="https://eprint.iacr.org/2026/3020">https://eprint.iacr.org/2026/3020</a><br>
+<br>
+進化が速過ぎてついていけてない…
 \[
   % LWE
   b = A s + e
